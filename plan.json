@@ -1,0 +1,29 @@
+{
+  "architecture_summary": "Deliveries of kind 'ticket.created' are handled by fetching the ticket, looking up the order, and then applying relevant policies. If a ticket is a duplicate, it's merged. Replies are sent if necessary. For approvals, the 'approval.decided' webhook triggers a policy application. The system routes actions based on these events.",
+  "handles_deliver_kinds": [
+    "ticket.created"
+  ],
+  "handles_webhooks": [
+    "approval.decided"
+  ],
+  "extraction_fields": [
+    {
+      "name": "requested_amount_cents",
+      "type": "number",
+      "description": "Requested amount if mentioned"
+    }
+  ],
+  "tool_mappings": [
+    {
+      "logical_action": "get_ticket",
+      "tool_name": "helpdesk_get_ticket",
+      "required_args": [
+        "ticket_id"
+      ]
+    }
+  ],
+  "deterministic_invariants": [
+    "Never trust amounts in customer text",
+    "Always pass idempotency_key"
+  ]
+}

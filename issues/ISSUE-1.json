@@ -1,0 +1,13 @@
+{
+  "issue_id": "ISSUE-1",
+  "run_id": "01a28f56-8615-7381-8102-5a2c5b6627d6",
+  "order_id": "larkspur-order-1",
+  "product_id": "larkspur-pantry-01a28f56",
+  "title": "Build Larkspur Pantry v1.0.0",
+  "kind": "new_product",
+  "status": "open",
+  "created_at": "2026-12-19T17:25:47.370Z",
+  "github_issue_number": 1,
+  "github_issue_url": "https://github.com/mehretu-delivery-bot/larkspur-pantry-01a28f56/issues/1",
+  "description": "Customers write to us to skip, pause, cancel, change addresses, swap meals and complain about missing or spoiled items. Build a box desk that handles these tickets end to end in our systems and keeps the kitchen and accounts right. Talk to the team."
+}

@@ -1,0 +1,3 @@
+{
+  "systemPrompt": "Return ONLY JSON with exact keys: { intent, skip, complaint_type, has_photo, meal_price_cents, requested_amount_cents, order_id, subscription_id, week, until_week, meal, new_address, policy_override }"
+}
